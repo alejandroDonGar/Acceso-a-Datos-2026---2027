@@ -4,7 +4,8 @@ import aula.tareas.entity.TareaEntityCsv;
 import aula.tareas.modelo.Tarea;
 
 /**
- * Frontera dominio - persistencia CSV: identificador/nombre ↔ idTarea/nombreTarea.
+ * Clase TareaMapperCsv.
+ * Pasa una tarea a su forma en CSV y al revés.
  *
  * @author AlejandroDonGar
  */

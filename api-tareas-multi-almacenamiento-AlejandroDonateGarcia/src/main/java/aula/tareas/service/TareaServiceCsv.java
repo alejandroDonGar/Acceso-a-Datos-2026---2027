@@ -11,8 +11,8 @@ import java.util.List;
 import java.util.Optional;
 
 /**
- * Servicio de tareas sobre el fichero data/tarea.csv. El nombre del bean ("tareaServiceCsv")
- * es el que pide el {@code @Qualifier} del controlador.
+ * Clase TareaServiceCsv.
+ * Gestiona las tareas guardadas en CSV.
  *
  * @author AlejandroDonGar
  */

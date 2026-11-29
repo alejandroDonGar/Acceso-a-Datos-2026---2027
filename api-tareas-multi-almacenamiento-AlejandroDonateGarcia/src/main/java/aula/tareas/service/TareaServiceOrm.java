@@ -11,8 +11,8 @@ import java.util.List;
 import java.util.Optional;
 
 /**
- * Servicio de tareas sobre la tabla tareas_orm con Spring Data JPA. El nombre del bean ("tareaServiceOrm")
- * es el que pide el {@code @Qualifier} del controlador.
+ * Clase TareaServiceOrm.
+ * Gestiona las tareas guardadas en ORM.
  *
  * @author AlejandroDonGar
  */

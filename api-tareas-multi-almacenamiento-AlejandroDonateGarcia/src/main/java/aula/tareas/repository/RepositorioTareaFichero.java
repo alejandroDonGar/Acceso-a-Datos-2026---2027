@@ -6,8 +6,8 @@ import java.util.List;
 import java.util.Optional;
 
 /**
- * CRUD compartido por los formatos de fichero, con lectura del fichero en cada operación.
- * Las subclases solo saben leer ({@code readAll}) y escribir ({@code writeAll}) la lista entera.
+ * Clase RepositorioTareaFichero.
+ * Lo que comparten los repositorios que guardan en un fichero.
  *
  * @author AlejandroDonGar
  */

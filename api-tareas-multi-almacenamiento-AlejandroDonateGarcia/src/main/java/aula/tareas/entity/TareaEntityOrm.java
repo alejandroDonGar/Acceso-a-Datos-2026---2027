@@ -8,8 +8,8 @@ import jakarta.persistence.Id;
 import jakarta.persistence.Table;
 
 /**
- * Entidad JPA de la tabla tareas_orm. Los atributos se llaman distinto que las
- * columnas, por eso cada uno lleva su {@code @Column(name = ...)}.
+ * Clase TareaEntityOrm.
+ * Una tarea tal como se guarda en ORM.
  *
  * @author AlejandroDonGar
  */

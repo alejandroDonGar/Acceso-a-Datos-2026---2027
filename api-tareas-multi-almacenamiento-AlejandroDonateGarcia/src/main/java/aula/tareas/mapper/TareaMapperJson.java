@@ -4,7 +4,8 @@ import aula.tareas.entity.TareaEntityJson;
 import aula.tareas.modelo.Tarea;
 
 /**
- * Frontera dominio - persistencia JSON: identificador/nombre ↔ idTarea/nombreTarea.
+ * Clase TareaMapperJson.
+ * Pasa una tarea a su forma en JSON y al revés.
  *
  * @author AlejandroDonGar
  */

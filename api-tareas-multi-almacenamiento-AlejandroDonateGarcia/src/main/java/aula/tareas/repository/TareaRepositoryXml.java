@@ -16,8 +16,8 @@ import java.util.ArrayList;
 import java.util.List;
 
 /**
- * Repositorio de tareas sobre data/tarea.xml con Jackson {@code XmlMapper}. El CRUD lo hereda
- * de {@link RepositorioTareaFichero}; aquí solo se lee y se escribe el documento entero.
+ * Clase TareaRepositoryXml.
+ * Guarda y lee las tareas en XML.
  *
  * @author AlejandroDonGar
  */

@@ -21,8 +21,8 @@ import java.util.List;
 import java.util.Optional;
 
 /**
- * Repositorio de tareas sobre data/tarea.csv (cabecera {@code id,titulo}) con Commons CSV.
- * Cada operación lee la lista entera y, si cambia algo, la vuelve a escribir con {@code saveAll}.
+ * Clase TareaRepositoryCsv.
+ * Guarda y lee las tareas en CSV.
  *
  * @author AlejandroDonGar
  */

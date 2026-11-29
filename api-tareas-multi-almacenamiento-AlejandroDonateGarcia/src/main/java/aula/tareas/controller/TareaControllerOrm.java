@@ -27,8 +27,8 @@ import java.net.URI;
 import java.util.List;
 
 /**
- * API REST de tareas guardadas en la tabla tareas_orm con Spring Data JPA, en {@code /api/orm/tareas}.
- * Traduce el Optional/boolean del servicio a 200, 201, 204 o 404; el 400 lo da Spring con {@code @Valid}.
+ * Clase TareaControllerOrm.
+ * Recibe las peticiones de las tareas guardadas en ORM.
  *
  * @author AlejandroDonGar
  */

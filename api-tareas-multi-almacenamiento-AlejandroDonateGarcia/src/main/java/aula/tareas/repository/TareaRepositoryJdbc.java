@@ -12,7 +12,8 @@ import java.util.List;
 import java.util.Optional;
 
 /**
- * Repositorio de tareas sobre la tabla tareas_jdbc con {@link JdbcTemplate} y consultas con {@code ?}.
+ * Clase TareaRepositoryJdbc.
+ * Guarda y lee las tareas en JDBC.
  *
  * @author AlejandroDonGar
  */

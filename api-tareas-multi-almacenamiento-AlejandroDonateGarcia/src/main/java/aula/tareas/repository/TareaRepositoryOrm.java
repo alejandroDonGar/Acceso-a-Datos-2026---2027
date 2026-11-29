@@ -10,8 +10,8 @@ import java.util.List;
 import java.util.Optional;
 
 /**
- * Repositorio de tareas sobre la tabla tareas_orm. Envuelve a {@link ITareaRepositoryJpa}
- * para que el servicio siga trabajando con {@link Tarea} y no con la entidad JPA.
+ * Clase TareaRepositoryOrm.
+ * Guarda y lee las tareas en ORM.
  *
  * @author AlejandroDonGar
  */

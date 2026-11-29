@@ -1,7 +1,8 @@
 package aula.tareas.entity;
 
 /**
- * Fila del fichero CSV (columnas id y titulo).
+ * Clase TareaEntityCsv.
+ * Una tarea tal como se guarda en CSV.
  *
  * @author AlejandroDonGar
  */

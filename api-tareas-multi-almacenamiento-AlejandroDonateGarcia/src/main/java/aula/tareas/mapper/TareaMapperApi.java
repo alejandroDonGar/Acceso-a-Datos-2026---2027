@@ -3,13 +3,17 @@ package aula.tareas.mapper;
 import aula.tareas.api.TareaResponse;
 import aula.tareas.modelo.Tarea;
 
+// Se pueden hacer tambien:
+// 1 - Quitando el final
+// 2 - Añadiendo encima '@Component("ClaseMapperTipo")'
+// 3 - Quitando los static
+//
+// Esto con todos los mapper
 /**
- * Se pueden hacer tambien:
- * 1 - Quitando el final
- * 2 - Añadiendo encima '@Component("ClaseMapperTipo")'
- * 3 - Quitando los static
+ * Clase TareaMapperApi.
+ * Pasa una tarea a la respuesta de la API.
  *
- * Esto con todos los mapper
+ * @author AlejandroDonGar
  */
 public final class TareaMapperApi {
     private TareaMapperApi() {}

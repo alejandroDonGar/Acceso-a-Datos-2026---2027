@@ -11,8 +11,8 @@ import java.util.List;
 import java.util.Optional;
 
 /**
- * Servicio de tareas sobre el fichero data/tarea.xml. El nombre del bean ("tareaServiceXml")
- * es el que pide el {@code @Qualifier} del controlador.
+ * Clase TareaServiceXml.
+ * Gestiona las tareas guardadas en XML.
  *
  * @author AlejandroDonGar
  */

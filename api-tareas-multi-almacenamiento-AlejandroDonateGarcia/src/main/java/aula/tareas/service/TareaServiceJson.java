@@ -11,8 +11,8 @@ import java.util.List;
 import java.util.Optional;
 
 /**
- * Servicio de tareas sobre el fichero data/tarea.json. El nombre del bean ("tareaServiceJson")
- * es el que pide el {@code @Qualifier} del controlador.
+ * Clase TareaServiceJson.
+ * Gestiona las tareas guardadas en JSON.
  *
  * @author AlejandroDonGar
  */

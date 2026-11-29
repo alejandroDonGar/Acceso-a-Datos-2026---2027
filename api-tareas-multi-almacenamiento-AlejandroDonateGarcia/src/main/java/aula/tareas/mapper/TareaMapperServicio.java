@@ -4,7 +4,8 @@ import aula.tareas.api.TareaRequest;
 import aula.tareas.modelo.Tarea;
 
 /**
- * Frontera API - servicio: convierte la petición en una {@link Tarea} del dominio.
+ * Clase TareaMapperServicio.
+ * Pasa una petición a una tarea.
  *
  * @author AlejandroDonGar
  */

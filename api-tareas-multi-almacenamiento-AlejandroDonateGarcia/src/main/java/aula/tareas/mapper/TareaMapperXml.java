@@ -4,7 +4,8 @@ import aula.tareas.entity.TareaEntityXml;
 import aula.tareas.modelo.Tarea;
 
 /**
- * Frontera dominio - persistencia XML: identificador/nombre ↔ idTarea/nombreTarea.
+ * Clase TareaMapperXml.
+ * Pasa una tarea a su forma en XML y al revés.
  *
  * @author AlejandroDonGar
  */

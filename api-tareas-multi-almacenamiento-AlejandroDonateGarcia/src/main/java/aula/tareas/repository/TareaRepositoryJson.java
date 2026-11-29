@@ -16,8 +16,8 @@ import java.util.List;
 import java.util.Optional;
 
 /**
- * Repositorio de tareas sobre data/tarea.json con Jackson. El fichero es un array de tareas;
- * si está vacío (como el inicial) se trata como una lista vacía.
+ * Clase TareaRepositoryJson.
+ * Guarda y lee las tareas en JSON.
  *
  * @author AlejandroDonGar
  */

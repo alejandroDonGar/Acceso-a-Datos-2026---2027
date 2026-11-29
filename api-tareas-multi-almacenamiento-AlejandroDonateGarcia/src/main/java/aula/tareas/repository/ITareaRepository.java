@@ -5,8 +5,8 @@ import java.util.List;
 import java.util.Optional;
 
 /**
- * Contrato de persistencia de tareas. Cada tecnología (CSV, JSON, XML, JDBC, ORM)
- * tiene su implementación; el servicio solo conoce esta interfaz.
+ * Interfaz ITareaRepository.
+ * Lo que tiene que saber hacer cualquier sitio donde se guardan tareas.
  *
  * @author AlejandroDonGar
  */

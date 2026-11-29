@@ -4,7 +4,8 @@ import aula.tareas.entity.TareaEntityJdbc;
 import aula.tareas.modelo.Tarea;
 
 /**
- * Frontera dominio - persistencia JDBC: identificador/nombre ↔ idTarea/nombreTarea.
+ * Clase TareaMapperJdbc.
+ * Pasa una tarea a su forma en JDBC y al revés.
  *
  * @author AlejandroDonGar
  */

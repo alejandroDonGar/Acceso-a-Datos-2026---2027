@@ -4,7 +4,8 @@ import aula.tareas.entity.TareaEntityOrm;
 import aula.tareas.modelo.Tarea;
 
 /**
- * Frontera dominio - persistencia ORM: identificador/nombre ↔ idTarea/nombreTarea.
+ * Clase TareaMapperOrm.
+ * Pasa una tarea a su forma en ORM y al revés.
  *
  * @author AlejandroDonGar
  */

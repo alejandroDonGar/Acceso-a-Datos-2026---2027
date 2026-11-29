@@ -11,8 +11,8 @@ import java.util.List;
 import java.util.Optional;
 
 /**
- * Servicio de tareas sobre la tabla tareas_jdbc con JdbcTemplate. El nombre del bean ("tareaServiceJdbc")
- * es el que pide el {@code @Qualifier} del controlador.
+ * Clase TareaServiceJdbc.
+ * Gestiona las tareas guardadas en JDBC.
  *
  * @author AlejandroDonGar
  */

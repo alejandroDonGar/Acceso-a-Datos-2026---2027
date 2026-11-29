@@ -1,7 +1,8 @@
 package aula.tareas.entity;
 
 /**
- * Elemento {@code <tarea>} del documento data/tarea.xml.
+ * Clase TareaEntityXml.
+ * Una tarea tal como se guarda en XML.
  *
  * @author AlejandroDonGar
  */

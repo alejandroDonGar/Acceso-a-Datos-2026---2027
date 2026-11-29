@@ -27,8 +27,8 @@ import java.net.URI;
 import java.util.List;
 
 /**
- * API REST de tareas guardadas en la tabla tareas_jdbc con JdbcTemplate, en {@code /api/jdbc/tareas}.
- * Traduce el Optional/boolean del servicio a 200, 201, 204 o 404; el 400 lo da Spring con {@code @Valid}.
+ * Clase TareaControllerJdbc.
+ * Recibe las peticiones de las tareas guardadas en JDBC.
  *
  * @author AlejandroDonGar
  */

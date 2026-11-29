@@ -2,11 +2,12 @@ package aula.tareas.entity;
 
 import com.fasterxml.jackson.annotation.JsonAlias;
 
+// Diferencia entre cuando usar record o cuando usar class.
+// Según el profe dependiendo de como se vaya buscar la informacion. Si se usan coloeciones que requieran de Equals por ejemplo se usa class.
+// Expandir en eso.
 /**
- * Tarea tal como se guarda en data/tarea.json.
- * Diferencia entre cuando usar record o cuando usar class.
- * Según el profe dependiendo de como se vaya buscar la informacion. Si se usan coloeciones que requieran de Equals por ejemplo se usa class.
- * Expandir en eso.
+ * Clase TareaEntityJson.
+ * Una tarea tal como se guarda en JSON.
  *
  * @author AlejandroDonGar
  */

@@ -27,8 +27,8 @@ import java.net.URI;
 import java.util.List;
 
 /**
- * API REST de tareas guardadas en el fichero data/tarea.csv, en {@code /api/csv/tareas}.
- * Traduce el Optional/boolean del servicio a 200, 201, 204 o 404; el 400 lo da Spring con {@code @Valid}.
+ * Clase TareaControllerCsv.
+ * Recibe las peticiones de las tareas guardadas en CSV.
  *
  * @author AlejandroDonGar
  */

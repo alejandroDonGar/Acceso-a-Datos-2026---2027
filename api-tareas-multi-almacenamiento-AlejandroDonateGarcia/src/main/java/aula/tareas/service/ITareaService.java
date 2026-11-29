@@ -6,9 +6,8 @@ import java.util.List;
 import java.util.Optional;
 
 /**
- * Casos de uso de las tareas. Hay una implementación por tecnología y cada una usa
- * el repositorio de la suya. No lanza excepciones: un ID inexistente se indica con
- * {@code Optional.empty()} o {@code false}.
+ * Interfaz ITareaService.
+ * Lo que se puede hacer con las tareas.
  *
  * @author AlejandroDonGar
  */
