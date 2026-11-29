@@ -1,5 +1,7 @@
 package aula.tareas.repository;
 
+import aula.tareas.entity.TareaEntityOrm;
+import aula.tareas.mapper.TareaMapperOrm;
 import aula.tareas.modelo.Tarea;
 import org.springframework.beans.factory.annotation.Qualifier;
 import org.springframework.stereotype.Repository;
@@ -7,6 +9,12 @@ import org.springframework.stereotype.Repository;
 import java.util.List;
 import java.util.Optional;
 
+/**
+ * Repositorio de tareas sobre la tabla tareas_orm. Envuelve a {@link ITareaRepositoryJpa}
+ * para que el servicio siga trabajando con {@link Tarea} y no con la entidad JPA.
+ *
+ * @author AlejandroDonGar
+ */
 @Repository
 @Qualifier("tareaRepositoryOrm")
 public class TareaRepositoryOrm implements ITareaRepository {
@@ -18,31 +26,37 @@ public class TareaRepositoryOrm implements ITareaRepository {
 
     @Override
     public List<Tarea> findAll() {
-        // TODO: Recuperar las tareas de este almacenamiento.
-        throw new UnsupportedOperationException("Pendiente de implementar");
+        return jpa.findAll().stream().map(TareaMapperOrm::toDomain).toList();
     }
 
     @Override
     public Optional<Tarea> findById(long id) {
-        // TODO: Buscar una tarea por identificador.
-        throw new UnsupportedOperationException("Pendiente de implementar");
+        return jpa.findById(id).map(TareaMapperOrm::toDomain);
     }
 
     @Override
     public Tarea create(Tarea tarea) {
-        // TODO: Guardar la tarea nueva y devolverla con su identificador.
-        throw new UnsupportedOperationException("Pendiente de implementar");
+        // con id null, save hace un INSERT y devuelve la entidad con el id generado
+        TareaEntityOrm entity = jpa.save(TareaMapperOrm.toEntity(tarea));
+        return TareaMapperOrm.toDomain(entity);
     }
 
     @Override
     public Optional<Tarea> update(Tarea tarea) {
-        // TODO: Actualizar una tarea existente.
-        throw new UnsupportedOperationException("Pendiente de implementar");
+        // sin esta comprobación, save insertaría una tarea nueva si el id no existe
+        if (!jpa.existsById(tarea.identificador())) {
+            return Optional.empty();
+        }
+        TareaEntityOrm entity = jpa.save(TareaMapperOrm.toEntity(tarea));
+        return Optional.of(TareaMapperOrm.toDomain(entity));
     }
 
     @Override
     public boolean delete(long id) {
-        // TODO: Eliminar la tarea y comunicar si existía.
-        throw new UnsupportedOperationException("Pendiente de implementar");
+        if (!jpa.existsById(id)) {
+            return false;
+        }
+        jpa.deleteById(id);
+        return true;
     }
 }

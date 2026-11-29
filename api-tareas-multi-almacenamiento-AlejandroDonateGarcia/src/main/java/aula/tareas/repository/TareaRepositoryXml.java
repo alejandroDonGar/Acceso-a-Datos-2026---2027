@@ -1,6 +1,7 @@
 package aula.tareas.repository;
 
 import aula.tareas.entity.TareaEntityXml;
+import aula.tareas.mapper.TareaMapperXml;
 import aula.tareas.modelo.Tarea;
 import org.springframework.beans.factory.annotation.Qualifier;
 import org.springframework.stereotype.Repository;
@@ -8,9 +9,18 @@ import com.fasterxml.jackson.annotation.JsonRootName;
 import tools.jackson.dataformat.xml.XmlMapper;
 import tools.jackson.dataformat.xml.annotation.JacksonXmlElementWrapper;
 import tools.jackson.dataformat.xml.annotation.JacksonXmlProperty;
+
+import java.io.File;
 import java.nio.file.Path;
+import java.util.ArrayList;
 import java.util.List;
 
+/**
+ * Repositorio de tareas sobre data/tarea.xml con Jackson {@code XmlMapper}. El CRUD lo hereda
+ * de {@link RepositorioTareaFichero}; aquí solo se lee y se escribe el documento entero.
+ *
+ * @author AlejandroDonGar
+ */
 @Repository
 @Qualifier("tareaRepositoryXml")
 public class TareaRepositoryXml extends RepositorioTareaFichero {
@@ -27,6 +37,7 @@ public class TareaRepositoryXml extends RepositorioTareaFichero {
         this.path = path;
     }
 
+    // Clase contenedora: <tareas><tarea>…</tarea><tarea>…</tarea></tareas>
     @JsonRootName("tareas")
     public static class DocumentoXml {
         @JacksonXmlElementWrapper(useWrapping = false)
@@ -50,13 +61,28 @@ public class TareaRepositoryXml extends RepositorioTareaFichero {
 
     @Override
     List<Tarea> readAll() {
-        // TODO: Leer el documento XML y recuperar sus tareas.
-        throw new UnsupportedOperationException("Pendiente de implementar");
+        File fichero = path.toFile();
+        List<Tarea> tareas = new ArrayList<>();
+        // el fichero no existe hasta la primera alta
+        if (!fichero.exists() || fichero.length() == 0) {
+            return tareas;
+        }
+        DocumentoXml documento = mapper.readValue(fichero, DocumentoXml.class);
+        // <tareas/> sin hijos deja la lista a null
+        if (documento.getTareas() != null) {
+            for (TareaEntityXml entity : documento.getTareas()) {
+                tareas.add(TareaMapperXml.toDomain(entity));
+            }
+        }
+        return tareas;
     }
 
     @Override
     void writeAll(List<Tarea> tareas) {
-        // TODO: Convertir las tareas y escribir el documento XML.
-        throw new UnsupportedOperationException("Pendiente de implementar");
+        List<TareaEntityXml> entities = new ArrayList<>();
+        for (Tarea tarea : tareas) {
+            entities.add(TareaMapperXml.toEntity(tarea));
+        }
+        mapper.writerWithDefaultPrettyPrinter().writeValue(path.toFile(), new DocumentoXml(entities));
     }
 }
