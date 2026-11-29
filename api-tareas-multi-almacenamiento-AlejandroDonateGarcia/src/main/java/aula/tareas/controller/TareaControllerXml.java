@@ -56,7 +56,6 @@ public class TareaControllerXml {
             @ApiResponse(responseCode = "404", description = "No existe ninguna tarea con ese ID", content = @Content)
     })
     public ResponseEntity<TareaResponse> buscar(@PathVariable long id) {
-        // Optional vacío = el ID no existe → 404
         return servicio.buscar(id)
                 .map(tarea -> ResponseEntity.ok(TareaMapperApi.toResponse(tarea)))
                 .orElse(ResponseEntity.notFound().build());
@@ -70,7 +69,6 @@ public class TareaControllerXml {
     })
     public ResponseEntity<TareaResponse> crear(@Valid @RequestBody TareaRequest request) {
         Tarea creada = servicio.crear(request);
-        // Location = la URL de esta petición + /{id} de la tarea creada
         URI location = ServletUriComponentsBuilder.fromCurrentRequest()
                 .path("/{id}")
                 .buildAndExpand(creada.identificador())
