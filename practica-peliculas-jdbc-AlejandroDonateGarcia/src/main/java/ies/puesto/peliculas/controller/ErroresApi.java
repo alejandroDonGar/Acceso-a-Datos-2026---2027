@@ -1,4 +1,4 @@
-package ies.puesto.peliculas.controller.api;
+package ies.puesto.peliculas.controller;
 
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ProblemDetail;

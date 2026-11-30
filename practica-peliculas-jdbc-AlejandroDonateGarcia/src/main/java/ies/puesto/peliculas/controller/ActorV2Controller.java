@@ -1,4 +1,4 @@
-package ies.puesto.peliculas.controller.api;
+package ies.puesto.peliculas.controller;
 
 import ies.puesto.peliculas.controller.api.ActorEdicionRequest;
 import ies.puesto.peliculas.controller.api.ActorRequest;

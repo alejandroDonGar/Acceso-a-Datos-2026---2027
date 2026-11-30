@@ -1,7 +1,6 @@
-package ies.puesto.peliculas.controller.api;
+package ies.puesto.peliculas.controller;
 
 import ies.puesto.peliculas.service.CategoriaService;
-import ies.puesto.peliculas.controller.api.*;
 import ies.puesto.peliculas.mapper.CategoriaMapper;
 import io.swagger.v3.oas.annotations.Operation;
 import io.swagger.v3.oas.annotations.tags.Tag;

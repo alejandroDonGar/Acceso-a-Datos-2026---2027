@@ -1,6 +1,6 @@
 package ies.puesto.peliculas.controller.mapper;
 
-import ies.puesto.peliculas.controller.api.PeliculaEdicionRequest;
+import ies.puesto.peliculas.controller.PeliculaEdicionRequest;
 import ies.puesto.peliculas.controller.api.PeliculaRequest;
 import ies.puesto.peliculas.controller.api.PeliculaResponse;
 import ies.puesto.peliculas.model.Pelicula;
