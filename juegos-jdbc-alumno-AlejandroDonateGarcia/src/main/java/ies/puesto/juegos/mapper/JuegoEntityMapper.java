@@ -14,8 +14,12 @@ public final class JuegoEntityMapper {
     private JuegoEntityMapper() {}
 
     public static Juego toDomain(JuegoEntity entity) {
-        return new Juego(entity.getIdFila(), entity.getNombreFila(), entity.getCategoriaFila(),
-                entity.getPrecioFila(), entity.getMinJugadoresFila(), entity.getMaxJugadoresFila(),
+        return new Juego(entity.getIdFila(),
+                entity.getNombreFila(),
+                entity.getCategoriaFila(),
+                entity.getPrecioFila(),
+                entity.getMinJugadoresFila(),
+                entity.getMaxJugadoresFila(),
                 entity.getDuracionFila());
     }
 }
