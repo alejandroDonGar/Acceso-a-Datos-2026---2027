@@ -1,13 +1,29 @@
 package ies.puesto.juegos.mapper;
 
-import java.sql.ResultSet;
-
 import ies.puesto.juegos.repository.entity.JuegoEntity;
+import org.springframework.jdbc.core.RowMapper;
 
+import java.sql.ResultSet;
+import java.sql.SQLException;
 
-final class JuegoRowMapper  {
+/**
+ * Clase JuegoRowMapper.
+ * Lee una fila de la consulta y la pasa a JuegoEntity.
+ *
+ * @author AlejandroDonGar
+ */
+// JdbcTemplate llama a mapRow una vez por cada fila del ResultSet
+public final class JuegoRowMapper implements RowMapper<JuegoEntity> {
 
-    public JuegoEntity mapRow(ResultSet rs)  {
-        throw new UnsupportedOperationException("Pendiente de implementar");
+    @Override
+    public JuegoEntity mapRow(ResultSet rs, int rowNum) throws SQLException {
+        return new JuegoEntity(
+                rs.getLong("id"),
+                rs.getString("nombre"),
+                rs.getString("categoria"),
+                rs.getInt("precio_centimos"),
+                rs.getInt("min_jugadores"),
+                rs.getInt("max_jugadores"),
+                rs.getInt("duracion_minutos"));
     }
 }
